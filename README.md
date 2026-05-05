@@ -100,11 +100,4 @@
   </tr>
 </table>
 
----
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adedamola18&show_icons=true&theme=default" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adedamola18" alt="GitHub Streak"/>
-</p>
