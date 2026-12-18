@@ -1,16 +1,26 @@
 <h1 align="center">Hi 👋, I'm Damola Olutoke</h1>
-<h3 align="center">A self-motivated software engineer with a knack for clean interfaces</h3>
+<h3 align="center">A software engineer bringing production experience into AI and machine learning</h3>
 
 ---
 
 ### 🚀 About Me
 
-- 🌱 I'm currently building **scalable applications** with **TypeScript** and **Next.js**, while exploring **Blockchain** and **AI**
+- 🌱 I'm currently building **AI-powered products** and training **machine learning models** with **Python** and **PyTorch**, on the back of years shipping **scalable applications** with **TypeScript** and **Next.js**
+- 🔬 I run my own **ML experiments** end to end, from data pipelines and models written from scratch to evaluation and a write-up
 - 📖 In my free time, I read about **AI Ethics and Governance**
-- 👯 I'm looking to collaborate on **any project that challenges my growth**
-- 💬 Ask me about **Product, AI Ethics, React and Compliance**
+- 👯 I'm looking to collaborate on **AI and ML projects that challenge my growth**
+- 💬 Ask me about **Applied AI, Machine Learning, React and Product**
 - 📫 Reach me at **olutokeezekiel18@gmail.com**
 - 😄 Pronouns: **He/Him**
+
+---
+
+### 🧪 What I'm Working On
+
+- [**Before the Build Breaks**](https://github.com/Adedamola18/first-failure-prediction): predicting the first failure in a GitHub Actions workflow before the run starts, on 136,831 runs from 32 open-source projects, with a neural network written by hand in NumPy
+- [**CNN degradation hunt**](https://github.com/Adedamola18/cnn-degradation-hunt): looking for the depth where plain CNNs degrade, with plain and residual networks trained from scratch in PyTorch on CIFAR-10 and Tiny ImageNet
+- [**The Long Watch**](https://github.com/Adedamola18/nasa-flame-sense): 25 years of satellite fire detections harmonised into one global record with LightGBM, built for the NASA Space Apps Challenge 2026
+- [**Hoop**](https://github.com/Adedamola18/hoop): a macOS utility that turns the MacBook notch into a dynamic control center
 
 ---
 
@@ -28,6 +38,45 @@
 ---
 
 ### 🛠️ Languages & Tools
+
+**AI & Machine Learning**
+
+<table>
+  <tr>
+    <td align="center" width="80">
+      <a href="https://www.python.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+      </a>
+      <br/>Python
+    </td>
+    <td align="center" width="80">
+      <a href="https://pytorch.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch"/>
+      </a>
+      <br/>PyTorch
+    </td>
+    <td align="center" width="80">
+      <a href="https://numpy.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
+      </a>
+      <br/>NumPy
+    </td>
+    <td align="center" width="80">
+      <a href="https://pandas.pydata.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas"/>
+      </a>
+      <br/>pandas
+    </td>
+    <td align="center" width="80">
+      <a href="https://scikit-learn.org/" target="_blank">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn"/>
+      </a>
+      <br/>scikit-learn
+    </td>
+  </tr>
+</table>
+
+**Software Engineering**
 
 <table>
   <tr>
@@ -99,5 +148,3 @@
     </td>
   </tr>
 </table>
-
-
